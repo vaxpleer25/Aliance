@@ -9,6 +9,11 @@
   </head>
   <body>
     <nav class="navbar">
+      <a href="#" class="mobile-menu-button">
+        <span class="mobile-menu-button-line"></span>
+        <span class="mobile-menu-button-line"></span>
+        <span class="mobile-menu-button-line"></span>
+      </a>
       <a href="./" class="header-logo">
         <svg class="logo-svg" width="140" height="44">
           <use href="img/sprite.svg#logo-light"></use>
@@ -32,7 +37,7 @@
         </li>
       </ul>
       <div class="header-phone">
-        <svg class="icon" width="24" height="24">
+        <svg class="icon" width="24" height="24" fill="#5C8EE6">
           <use href="img/sprite.svg#phone"></use>
         </svg>
         <a href="tel:+74996861014" class="header-phone-link">
@@ -40,7 +45,12 @@
         </a>
       </div>
       <!-- /.header-phone -->
-      <button class="header-button button">Получить консультацию</button>
+      <button class="header-button button">
+        <svg class="header-button-icon icon" width="24" height="24">
+          <use href="img/sprite.svg#phone"></use>
+        </svg>
+        <span class="header-button-text">Получить консультацию</span>
+      </button>
     </nav>
     <!-- /.navbar -->
     <header class="header header-image">
