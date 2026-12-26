@@ -38,10 +38,9 @@ mMenuToggle.addEventListener("click", (event) => {
   menu.classList.contains("is-open") ? closeMenu() : openMenu();
 });
 
-const swiper = new Swiper(".swiper", {
+const swiper = new Swiper(".slider1", {
   speed: 400,
   autoHeight: true,
-  loop: true,
   slidesPerView: 5,
   navigation: {
     nextEl: ".slider-button-next",
@@ -65,6 +64,32 @@ const swiper = new Swiper(".swiper", {
     },
     1800: {
       slidesPerView: 5,
+    },
+  },
+});
+const swiper2 = new Swiper(".slider2", {
+  speed: 400,
+  height: 182,
+  slidesPerView: 4,
+  navigation: {
+    nextEl: ".slider-button-next2",
+    prevEl: ".slider-button-prev2",
+  },
+  breakpoints: {
+    // when window width is >= 320px
+    500: {
+      slidesPerView: 1,
+    },
+    800: {
+      slidesPerView: 2,
+    },
+    // when window width is >= 480px
+    1200: {
+      slidesPerView: 3,
+    },
+    // when window width is >= 640px
+    1600: {
+      slidesPerView: 4,
     },
   },
 });

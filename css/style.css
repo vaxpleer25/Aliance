@@ -176,12 +176,23 @@ body {
   display: none;
 }
 .slider-button-prev,
-.slider-button-next {
+.slider-button-next,
+.slider-button-prev2,
+.slider-button-next2 {
   flex-basis: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   border: 1px solid rgba(235, 235, 240, 0.2);
+}
+.nav2 {
+  width: 120px;
+  height: 40px;
+  float: inline-end;
+}
+.slider-button-prev2,
+.slider-button-next2 {
+  background-color: #5c8ee5;
 }
 
 .header-features {
