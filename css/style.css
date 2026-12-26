@@ -173,7 +173,7 @@ body {
 
 .slider-navigation {
   height: 44px;
-  display: flex;
+  display: none;
 }
 .slider-button-prev,
 .slider-button-next {
@@ -198,6 +198,7 @@ body {
   padding: 1.875rem 3.125rem 0px 3.125rem;
   border: 1px solid rgba(235, 235, 240, 0.2);
   width: 18.75rem;
+  height: 100%;
 }
 
 .header-features-text {
@@ -286,9 +287,12 @@ body {
   display: none;
 }
 
-@media (max-width: 1850px) {
+@media (max-width: 1800px) {
   html {
     font-size: 0.875rem;
+  }
+  .slider-navigation {
+    display: flex;
   }
 }
 
@@ -438,6 +442,14 @@ body {
 
   .close-menu .mobile-menu-button-line:nth-child(3) {
     transform: rotate(-45deg) translateY(-16px);
+  }
+}
+@media (max-width: 1000px) {
+  .container {
+    max-width: 55rem;
+  }
+  .header-title {
+    font-size: 3rem;
   }
 }
 @media (max-width: 800px) {

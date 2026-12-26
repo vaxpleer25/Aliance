@@ -47,11 +47,6 @@ const swiper = new Swiper(".swiper", {
     nextEl: ".slider-button-next",
     prevEl: ".slider-button-prev",
   },
-  effect: "coverflow",
-  coverflowEffect: {
-    rotate: 30,
-    slideShadows: false,
-  },
   breakpoints: {
     // when window width is >= 320px
     500: {
@@ -67,6 +62,9 @@ const swiper = new Swiper(".swiper", {
     // when window width is >= 640px
     1600: {
       slidesPerView: 4,
+    },
+    1800: {
+      slidesPerView: 5,
     },
   },
 });
