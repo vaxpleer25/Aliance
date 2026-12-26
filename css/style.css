@@ -4,6 +4,7 @@
 
 html {
   font-size: 1rem;
+  overflow-x: hidden;
   transition: font-size 0.1s;
 }
 
@@ -321,6 +322,7 @@ body {
     width: 100%;
     height: 1px;
     background-color: #fff;
+    transition: transform 0.2s;
   }
   .mobile-menu-button-line:nth-child(2) {
     width: 85%;
@@ -422,8 +424,19 @@ body {
     line-height: 160%;
     color: #292d33;
   }
+  .close-menu .mobile-menu-button-line:nth-child(2) {
+    display: none;
+  }
+
+  .close-menu .mobile-menu-button-line:nth-child(1) {
+    transform: rotate(45deg) translateY(12px);
+  }
+
+  .close-menu .mobile-menu-button-line:nth-child(3) {
+    transform: rotate(-45deg) translateY(-12px);
+  }
 }
-@media (max-width: 1200px) {
+@media (max-width: 800px) {
   .container {
     max-width: 40rem;
   }
